@@ -1,3 +1,5 @@
 {"id": "a7d9fc15", "ts": "2026-11-29T06:00:00+09:00", "kind": "start", "habit": "morning-workout", "text": "6 giờ tới 6 giờ 30, tập thể dục", "logged_at": "2026-11-29T06:31:38.849676+09:00"}
 {"id": "dde2c935", "ts": "2026-11-29T06:30:00+09:00", "kind": "done", "habit": "morning-workout", "text": "tập xong lúc 6:30", "logged_at": "2026-11-29T06:31:38.950223+09:00"}
 {"id": "17670714", "ts": "2026-11-29T06:30:00+09:00", "kind": "note", "text": "6 giờ 30 đến 6 giờ 45 phút, thiền", "logged_at": "2026-11-29T07:27:05.571737+09:00"}
+{"id": "c75e3e21", "ts": "2026-11-29T06:45:00+09:00", "kind": "start", "habit": "breakfast", "text": "6h45 tới 7h15, ăn sáng", "logged_at": "2026-11-29T07:27:17.962623+09:00"}
+{"id": "553bf9b2", "ts": "2026-11-29T07:15:00+09:00", "kind": "done", "habit": "breakfast", "text": "ăn sáng xong lúc 7h15", "logged_at": "2026-11-29T07:27:18.090664+09:00"}
