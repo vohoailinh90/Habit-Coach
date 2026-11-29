@@ -1,2 +1,4 @@
 {"id": "53383e90", "ts": "2026-11-30T06:00:00+09:00", "kind": "start", "habit": "morning-workout", "text": "Hôm nay từ 6h đến 6h30, tập thể dục", "logged_at": "2026-11-30T06:31:20.003767+09:00"}
 {"id": "bf1b6ab9", "ts": "2026-11-30T06:30:00+09:00", "kind": "done", "habit": "morning-workout", "text": "tập xong lúc 6h30", "logged_at": "2026-11-30T06:31:20.097520+09:00"}
+{"id": "59353218", "ts": "2026-11-30T06:30:00+09:00", "kind": "start", "habit": "meditation", "text": "6h30 đến 6h45, thiền", "logged_at": "2026-11-30T06:54:05.753406+09:00"}
+{"id": "4c8c8ab9", "ts": "2026-11-30T06:45:00+09:00", "kind": "done", "habit": "meditation", "text": "thiền xong lúc 6h45", "logged_at": "2026-11-30T06:54:05.846548+09:00"}

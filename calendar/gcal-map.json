@@ -26,52 +26,27 @@
     "english": {
       "calendar": "Study",
       "calendarId": "159056c60b6d732d659b20b5473fa92cbdc9ce6689191b17879b4286f24ef3a1@group.calendar.google.com",
-      "eventId": "in6rc3i9r4jc6p11lkjulai3fc"
-    },
-    "japanese-class": {
-      "calendar": "Study",
-      "calendarId": "159056c60b6d732d659b20b5473fa92cbdc9ce6689191b17879b4286f24ef3a1@group.calendar.google.com",
-      "eventId": "p0f41iekdn15l9vlh3j8ifr650"
+      "eventId": "1eercbp3o3mtthcjguuapv5qek"
     },
     "gym": {
       "calendar": "Exercise",
       "calendarId": "b60a7a8d433a03c2107529021a8f467c27b96b6cc7ce67987cd365dfd10aa2f6@group.calendar.google.com",
-      "eventId": "mrg8t43n2jgvmv974ph2a2drms"
-    },
-    "workout-late": {
-      "calendar": "Exercise",
-      "calendarId": "b60a7a8d433a03c2107529021a8f467c27b96b6cc7ce67987cd365dfd10aa2f6@group.calendar.google.com",
-      "eventId": "q8llno3lj64qrtg851q8iur2gc"
+      "eventId": "do3qul34bhh2adg2ufv6qvcqbc"
     },
     "reading": {
       "calendar": "Reading Book",
       "calendarId": "39bac60a4559df670e55c047d0f5990490fe72d6b6853ca35659cbc5a93157c6@group.calendar.google.com",
-      "eventId": "l1rpffd2s7u7hs5fpjr7to89ac"
-    },
-    "reading-late": {
-      "calendar": "Reading Book",
-      "calendarId": "39bac60a4559df670e55c047d0f5990490fe72d6b6853ca35659cbc5a93157c6@group.calendar.google.com",
-      "eventId": "qhjoitu3rrli5a1jaaqcrqb3so"
+      "eventId": "r7httmhpgncm25i2rm5ukoktls"
     },
     "shower": {
       "calendar": "Personal",
       "calendarId": "vohoailinh90@gmail.com",
-      "eventId": "8190mbg3uf5n527acrbm39rp7s"
-    },
-    "shower-late": {
-      "calendar": "Personal",
-      "calendarId": "vohoailinh90@gmail.com",
-      "eventId": "6apev7eiti4r2iut2rrtknsv98"
+      "eventId": "q248m9r8igm0qeq6h9sp1lbq0s"
     },
     "call-wife": {
       "calendar": "Personal",
       "calendarId": "vohoailinh90@gmail.com",
-      "eventId": "9u5qegkholtcv8i6jeo71eqd80"
-    },
-    "call-wife-late": {
-      "calendar": "Personal",
-      "calendarId": "vohoailinh90@gmail.com",
-      "eventId": "s6vcrrhrc5g3ufba53kl5k5shc"
+      "eventId": "rdgevlah2maqd1phre5movm8gg"
     },
     "morning-workout": {
       "calendar": "Exercise",
@@ -82,6 +57,11 @@
       "calendar": "Personal",
       "calendarId": "vohoailinh90@gmail.com",
       "eventId": "q3k78pmgnbpccfouvn947i37qg"
+    },
+    "meditation": {
+      "calendar": "Personal",
+      "calendarId": "vohoailinh90@gmail.com",
+      "eventId": "pf76tbkhaam8m8jj0krvn11m3o"
     }
   },
   "removed_by_owner_choice": [
@@ -102,6 +82,74 @@
       "calendarId": "159056c60b6d732d659b20b5473fa92cbdc9ce6689191b17879b4286f24ef3a1@group.calendar.google.com",
       "was": "weekdays 21:30-22:00 Asia/Tokyo, popup 10 min, series created 2026-05-17",
       "eventId": "6oss7tdkmlu6icu05hh6f8gn5v"
+    },
+    {
+      "when": "2026-11-30",
+      "why": "owner cancelled the Japanese class (2026-11-30)",
+      "summary": "Học tiếng Nhật với Yamashita sensei",
+      "habit": "japanese-class",
+      "calendar": "Study",
+      "calendarId": "159056c60b6d732d659b20b5473fa92cbdc9ce6689191b17879b4286f24ef3a1@group.calendar.google.com",
+      "was": "weekly TU,TH 20:00-21:30 JST, popup 10",
+      "eventId": "p0f41iekdn15l9vlh3j8ifr650"
+    },
+    {
+      "when": "2026-11-30",
+      "why": "folded into gym: Tue/Thu are now regular days",
+      "summary": "Tập thể dục sau giờ học tiếng Nhật",
+      "habit": "workout-late",
+      "calendar": "Exercise",
+      "calendarId": "b60a7a8d433a03c2107529021a8f467c27b96b6cc7ce67987cd365dfd10aa2f6@group.calendar.google.com",
+      "was": "weekly TU,TH 21:30-22:00 JST, popup 10",
+      "eventId": "q8llno3lj64qrtg851q8iur2gc"
+    },
+    {
+      "when": "2026-11-30",
+      "why": "folded into shower",
+      "summary": "Tắm rửa (sau khi tập)",
+      "habit": "shower-late",
+      "calendar": "Personal",
+      "calendarId": "vohoailinh90@gmail.com",
+      "was": "weekly TU,TH 22:30-23:00 JST, popup 10",
+      "eventId": "6apev7eiti4r2iut2rrtknsv98"
+    },
+    {
+      "when": "2026-11-30",
+      "why": "folded into call-wife",
+      "summary": "Gọi điện cho vợ",
+      "habit": "call-wife-late",
+      "calendar": "Personal",
+      "calendarId": "vohoailinh90@gmail.com",
+      "was": "weekly TU,TH 23:30-00:00 JST, popup 10",
+      "eventId": "s6vcrrhrc5g3ufba53kl5k5shc"
+    },
+    {
+      "when": "2026-11-30",
+      "why": "folded into reading",
+      "summary": "Đọc sách",
+      "habit": "reading-late",
+      "calendar": "Reading Book",
+      "calendarId": "39bac60a4559df670e55c047d0f5990490fe72d6b6853ca35659cbc5a93157c6@group.calendar.google.com",
+      "was": "weekly TU,TH 23:00-23:15 JST, popup 10",
+      "eventId": "qhjoitu3rrli5a1jaaqcrqb3so"
+    },
+    {
+      "when": "2026-11-30",
+      "why": "recreated as daily series when Tue/Thu became regular days (old series only covered other weekdays)",
+      "habits": [
+        "gym",
+        "shower",
+        "english",
+        "reading",
+        "call-wife"
+      ],
+      "old_eventIds": [
+        "mrg8t43n2jgvmv974ph2a2drms",
+        "8190mbg3uf5n527acrbm39rp7s",
+        "in6rc3i9r4jc6p11lkjulai3fc",
+        "l1rpffd2s7u7hs5fpjr7to89ac",
+        "9u5qegkholtcv8i6jeo71eqd80"
+      ]
     }
   ]
 }
