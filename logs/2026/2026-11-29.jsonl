@@ -19,3 +19,5 @@
 {"id": "d9eddbcd", "ts": "2026-11-29T21:00:00+09:00", "kind": "done", "habit": "shower", "text": "tắm xong lúc 21h", "logged_at": "2026-11-29T21:04:01.308975+09:00"}
 {"id": "309a4ec7", "ts": "2026-11-29T21:00:00+09:00", "kind": "start", "habit": "english", "text": "21h đến 21h30 học tiếng Anh trên Udemy", "logged_at": "2026-11-29T21:29:15.699533+09:00"}
 {"id": "6b99b81a", "ts": "2026-11-29T21:30:00+09:00", "kind": "done", "habit": "english", "text": "học tiếng Anh xong lúc 21h30", "logged_at": "2026-11-29T21:29:15.817137+09:00"}
+{"kind": "void", "ref": "31203c41", "logged_at": "2026-11-29T22:01:06.529326+09:00"}
+{"id": "5e899d76", "ts": "2026-11-29T21:30:00+09:00", "kind": "note", "text": "21h30 tới 22h học tiếng Nhật", "logged_at": "2026-11-29T22:01:06.637218+09:00"}
