@@ -17,3 +17,5 @@
 {"id": "6d10f247", "ts": "2026-11-29T20:30:00+09:00", "kind": "done", "habit": "gym", "text": "gym tới 20h30", "logged_at": "2026-11-29T21:04:01.035663+09:00"}
 {"id": "c0279176", "ts": "2026-11-29T20:30:00+09:00", "kind": "start", "habit": "shower", "text": "tắm từ 20h30 đến 21h", "logged_at": "2026-11-29T21:04:01.167938+09:00"}
 {"id": "d9eddbcd", "ts": "2026-11-29T21:00:00+09:00", "kind": "done", "habit": "shower", "text": "tắm xong lúc 21h", "logged_at": "2026-11-29T21:04:01.308975+09:00"}
+{"id": "309a4ec7", "ts": "2026-11-29T21:00:00+09:00", "kind": "start", "habit": "english", "text": "21h đến 21h30 học tiếng Anh trên Udemy", "logged_at": "2026-11-29T21:29:15.699533+09:00"}
+{"id": "6b99b81a", "ts": "2026-11-29T21:30:00+09:00", "kind": "done", "habit": "english", "text": "học tiếng Anh xong lúc 21h30", "logged_at": "2026-11-29T21:29:15.817137+09:00"}
