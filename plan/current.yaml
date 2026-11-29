@@ -1,5 +1,5 @@
 # Weekly plan. Quote times ("07:30"). Prefer `python3 habit.py plan ...` and the Sunday review over hand edits.
-effective_from: '2026-10-07'
+effective_from: '2026-11-30'
 habits:
 - id: morning-workout
   name: Dậy và tập thể dục buổi sáng
@@ -119,7 +119,7 @@ habits:
   - sat
   - sun
   start: 07:45
-  duration_min: 60
+  duration_min: 30
   weight: 3
   anchor: sau khi dậy và uống nước, mở máy tính ngay
   tiny: mở bài học AI và làm xong mục đầu tiên
@@ -143,7 +143,7 @@ habits:
   - tue
   - thu
   start: '21:30'
-  duration_min: 60
+  duration_min: 30
   weight: 3
   keystone: true
   anchor: ngay sau khi kết thúc buổi học tiếng Nhật
@@ -180,7 +180,7 @@ habits:
   - tue
   - thu
   start: '23:00'
-  duration_min: 30
+  duration_min: 15
   weight: 2
   anchor: sau khi tắm xong
   tiny: đọc một trang
