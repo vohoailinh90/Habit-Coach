@@ -3,3 +3,14 @@
 {"id": "17670714", "ts": "2026-11-29T06:30:00+09:00", "kind": "note", "text": "6 giờ 30 đến 6 giờ 45 phút, thiền", "logged_at": "2026-11-29T07:27:05.571737+09:00"}
 {"id": "c75e3e21", "ts": "2026-11-29T06:45:00+09:00", "kind": "start", "habit": "breakfast", "text": "6h45 tới 7h15, ăn sáng", "logged_at": "2026-11-29T07:27:17.962623+09:00"}
 {"id": "553bf9b2", "ts": "2026-11-29T07:15:00+09:00", "kind": "done", "habit": "breakfast", "text": "ăn sáng xong lúc 7h15", "logged_at": "2026-11-29T07:27:18.090664+09:00"}
+{"id": "ceccef55", "ts": "2026-11-29T07:15:00+09:00", "kind": "start", "habit": "reading", "text": "từ 7 giờ 15 đến 9 giờ, đọc sách Never Split the Difference", "logged_at": "2026-11-29T21:01:58.624791+09:00"}
+{"id": "41fb3459", "ts": "2026-11-29T09:00:00+09:00", "kind": "done", "habit": "reading", "text": "đọc xong lúc 9 giờ", "logged_at": "2026-11-29T21:01:58.776682+09:00"}
+{"id": "c2e6f841", "ts": "2026-11-29T09:00:00+09:00", "kind": "note", "text": "9 giờ đến 10 giờ 30, nói chuyện với vợ", "logged_at": "2026-11-29T21:01:58.885105+09:00"}
+{"id": "5674a309", "ts": "2026-11-29T10:30:00+09:00", "kind": "note", "text": "10h30 đến 11h30, lướt mạng xã hội", "logged_at": "2026-11-29T21:01:58.999270+09:00"}
+{"id": "36d3f9d2", "ts": "2026-11-29T11:30:00+09:00", "kind": "note", "text": "11h30 đi siêu thị, mua đồ về nấu ăn tới 13h30", "logged_at": "2026-11-29T21:01:59.107531+09:00"}
+{"id": "c8f944db", "ts": "2026-11-29T13:30:00+09:00", "kind": "note", "text": "13h30 đi ngủ trưa", "logged_at": "2026-11-29T21:01:59.208976+09:00"}
+{"id": "6a7c6737", "ts": "2026-11-29T14:15:00+09:00", "kind": "note", "text": "14h15 tới 17h15, lướt mạng xã hội một cách vô bổ", "logged_at": "2026-11-29T21:01:59.313961+09:00"}
+{"id": "47dfd2b5", "ts": "2026-11-29T17:15:00+09:00", "kind": "note", "text": "17h15 đến 18h30, nấu ăn tối", "logged_at": "2026-11-29T21:01:59.421743+09:00"}
+{"id": "9da8ee7c", "ts": "2026-11-29T18:30:00+09:00", "kind": "note", "text": "18h30 đến 19h30, dọn dẹp nhà cửa", "logged_at": "2026-11-29T21:01:59.540645+09:00"}
+{"id": "4068afa0", "ts": "2026-11-29T19:30:00+09:00", "kind": "start", "habit": "gym", "text": "19h30 đi tập gym", "logged_at": "2026-11-29T21:01:59.660611+09:00"}
+{"id": "31203c41", "ts": "2026-11-29T21:00:00+09:00", "kind": "note", "text": "21h bắt đầu làm DRBFM", "logged_at": "2026-11-29T21:01:59.765014+09:00"}
